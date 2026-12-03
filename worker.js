@@ -26,7 +26,7 @@ async function getVPlan(env) { // function to retrieve the substitution plan fro
     const month = String(tmrw.getMonth() + 1).padStart(2, "0"); // get the month and add a leading zero if necessary
     const day = String(tmrw.getDate()).padStart(2, "0"); // get the day and add a leading zero if necessary
 
-    const url = `https://www.stundenplan24.de/10144801/vplan/vdaten/VplanKl${year}${month}${day}.xml`; // construct the URL for the XML file using the requested date
+    const url = `removed for savety reasons`; // construct the URL for the XML file using the requested date
 
     const response = await fetch(url, { // send an HTTP request to Stundenplan24
         headers: {
